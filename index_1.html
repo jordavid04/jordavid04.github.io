@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jorge David Bolognesi · Analista de Dados</title>
+<meta name="description" content="Analista de Dados com foco em Engenharia de Dados: Python, SQL, Power BI, Azure Databricks.">
+<meta name="theme-color" content="#06090f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#06090f; --bg2:#0b1019; --card:#0e1520; --line:#1a2433;
+  --text:#e8eef7; --muted:#8a99ad; --accent:#38bdf8; --accent2:#818cf8;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
+  --sans:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(6,9,15,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:var(--mono);font-size:15px}
+.logo b{color:var(--accent);font-weight:500}
+.nav-r{display:flex;gap:22px;align-items:center;font-size:14px;color:var(--muted)}
+.nav-r a:hover{color:var(--text)}
+.lang{font-family:var(--mono);font-size:12px;border:1px solid var(--line);background:none;color:var(--muted);padding:4px 10px;border-radius:6px;cursor:pointer}
+.lang:hover{color:var(--text);border-color:var(--accent)}
+@media(max-width:640px){.nav-r a.hide{display:none}}
+
+.hero{text-align:center;padding:90px 0 70px}
+.avatar{width:132px;height:132px;border-radius:50%;margin:0 auto 22px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));padding:3px}
+.avatar span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--bg2);font-family:var(--mono);font-size:38px;color:var(--accent)}
+.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.badge{display:inline-flex;gap:8px;align-items:center;font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:6px 14px;background:var(--bg2)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
+.hi{font-family:var(--mono);color:var(--muted);margin-top:26px;font-size:14px}
+h1{font-size:clamp(36px,7vw,60px);letter-spacing:-.02em;line-height:1.1;margin:6px 0 16px}
+.tag{max-width:600px;margin:0 auto;color:var(--muted);font-size:clamp(16px,2.4vw,19px)}
+.loc{color:var(--muted);font-size:14px;margin-top:14px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.btn{padding:11px 22px;border-radius:9px;font-weight:600;font-size:15px;border:1px solid var(--line);transition:.2s}
+.btn.p{background:var(--accent);color:#04121c;border-color:var(--accent)}
+.btn.p:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.btn.s:hover{border-color:var(--accent);color:var(--accent)}
+
+section{padding:70px 0;border-top:1px solid var(--line)}
+.sh{display:flex;align-items:baseline;gap:12px;margin-bottom:34px}
+.sh i{font-style:normal;font-family:var(--mono);color:var(--accent);font-size:14px}
+.sh h2{font-size:28px;letter-spacing:-.01em}
+.about p{color:#b6c2d2;margin-bottom:16px;max-width:760px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;text-align:center}
+.stat b{display:block;font-size:26px;color:var(--accent);font-family:var(--mono);font-weight:500}
+.stat span{color:var(--muted);font-size:13px}
+@media(max-width:560px){.stats{grid-template-columns:1fr}}
+
+.job{position:relative;padding:0 0 34px 28px;border-left:1px solid var(--line)}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.job h3{font-size:18px}
+.job h3 em{font-style:normal;color:var(--accent)}
+.meta{font-family:var(--mono);font-size:12px;color:var(--muted);margin:4px 0 12px}
+.job ul{list-style:none;color:#b6c2d2;font-size:15px}
+.job li{padding-left:18px;position:relative;margin-bottom:8px}
+.job li::before{content:"▹";position:absolute;left:0;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px;transition:.2s}
+a.card{color:inherit}
+.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.card h3{font-size:17px}
+.card p{color:var(--muted);font-size:14px;flex:1}
+.status{align-self:flex-start;font-family:var(--mono);font-size:11px;padding:3px 9px;border-radius:99px;border:1px solid var(--accent2);color:var(--accent2)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-family:var(--mono);font-size:11px;color:var(--accent);background:rgba(56,189,248,.08);border-radius:6px;padding:3px 8px}
+.note{margin-top:22px;color:var(--muted);font-size:14px}
+.note a{color:var(--accent);border-bottom:1px dashed var(--accent)}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.sk h4{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.08em;margin-bottom:12px;text-transform:uppercase}
+.sk .tags span{font-size:12px}
+.sk .tags span.lv{color:var(--muted);background:rgba(138,153,173,.1)}
+
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.cert{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.cert b{display:block}
+.cert span{color:var(--muted);font-size:13px}
+
+.contact{text-align:center}
+.contact p{color:var(--muted);max-width:480px;margin:0 auto 24px}
+.links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.links a{font-family:var(--mono);font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+.links a:hover{color:var(--accent);border-color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:var(--muted);font-size:13px;font-family:var(--mono)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a href="#top" class="logo">&lt;<b>jorge</b>.bolognesi /&gt;</a>
+  <nav class="nav-r">
+    <a class="hide" href="#sobre" data-i="nav_about"></a>
+    <a class="hide" href="#experiencia" data-i="nav_exp"></a>
+    <a class="hide" href="#projetos" data-i="nav_proj"></a>
+    <a class="hide" href="#skills">Skills</a>
+    <button class="lang" id="lang" aria-label="Idioma / Language">EN</button>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <div class="avatar"><span>JB</span></div>
+    <!-- Para usar sua foto: salve como foto.jpg na mesma pasta e troque a linha acima por:
+    <div class="avatar"><img src="foto.jpg" alt="Jorge David Bolognesi"></div> -->
+    <div class="badge"><i class="dot"></i><span data-i="badge"></span></div>
+    <p class="hi" data-i="hi"></p>
+    <h1>Jorge David Bolognesi</h1>
+    <p class="tag" data-i="tagline"></p>
+    <p class="loc">📍 Itajaí, Santa Catarina · Brasil</p>
+    <div class="cta">
+      <a class="btn p" href="#contato" data-i="cta1"></a>
+      <a class="btn s" href="#projetos" data-i="cta2"></a>
+    </div>
+  </div>
+</div>
+
+<section id="sobre" class="about"><div class="wrap">
+  <div class="sh"><i>01.</i><h2 data-i="nav_about"></h2></div>
+  <p data-i="about1"></p>
+  <p data-i="about2"></p>
+  <p data-i="about3"></p>
+  <div class="stats">
+    <div class="stat"><b>4</b><span data-i="st1"></span></div>
+    <div class="stat"><b>CPA-20</b><span data-i="st2"></span></div>
+    <div class="stat"><b>ETL/ELT</b><span data-i="st3"></span></div>
+  </div>
+</div></section>
+
+<section id="experiencia"><div class="wrap">
+  <div class="sh"><i>02.</i><h2 data-i="nav_exp"></h2></div>
+
+  <div class="job">
+    <h3><span data-i="j1t"></span> <em>@ Cantu Inc</em></h3>
+    <div class="meta" data-i="j1m"></div>
+    <ul>
+      <li data-i="j1a"></li><li data-i="j1b"></li><li data-i="j1c"></li><li data-i="j1d"></li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3><span data-i="j2t"></span> <em>@ SYNK</em></h3>
+    <div class="meta" data-i="j2m"></div>
+    <ul><li data-i="j2a"></li><li data-i="j2b"></li></ul>
+  </div>
+
+  <div class="job">
+    <h3><span data-i="j3t"></span> <em>@ Instituto Federal Catarinense</em></h3>
+    <div class="meta" data-i="j3m"></div>
+    <ul><li data-i="j3a"></li><li data-i="j3b"></li></ul>
+  </div>
+</div></section>
+
+<section id="projetos"><div class="wrap">
+  <div class="sh"><i>03.</i><h2 data-i="nav_proj"></h2></div>
+  <div class="grid">
+    <a class="card" href="https://github.com/jordavid04/monte-carlo-stock-simulator-b3" target="_blank" rel="noopener">
+      <h3 data-i="p1t"></h3><p data-i="p1d"></p>
+      <div class="tags"><span>Python</span><span>ETL</span><span>Power BI</span><span>Monte Carlo</span><span>GBM</span></div></a>
+    <a class="card" href="https://github.com/jordavid04/tender-monitoring-portal" target="_blank" rel="noopener">
+      <h3 data-i="p2t"></h3><p data-i="p2d"></p>
+      <div class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span></div></a>
+    <a class="card" href="https://github.com/jordavid04/ferramenta-assessoria-investimento-app" target="_blank" rel="noopener">
+      <h3 data-i="p3t"></h3><p data-i="p3d"></p>
+      <div class="tags"><span>TypeScript</span><span>Next.js</span><span>PostgreSQL</span><span>Gemini API</span></div></a>
+    <div class="card"><span class="status" data-i="wip"></span>
+      <h3 data-i="p4t"></h3><p data-i="p4d"></p>
+      <div class="tags"><span>Python</span><span>PostgreSQL</span><span>Data Quality</span><span>Docker</span></div></div>
+  </div>
+  </div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="sh"><i>04.</i><h2>Skills</h2></div>
+  <div class="skills">
+    <div class="sk"><h4 data-i="sk2"></h4><div class="tags"><span>Azure Databricks</span><span>Data Warehouse</span><span class="lv" data-i="pyspark"></span></div></div>
+    <div class="sk"><h4 data-i="sk4"></h4><div class="tags"><span>ETL / ELT</span><span>Data Quality</span><span data-i="sk_stat"></span><span data-i="sk_price"></span></div></div>
+    <div class="sk"><h4 data-i="sk1"></h4><div class="tags"><span>Python</span><span>SQL</span><span>DAX</span></div></div>
+    <div class="sk"><h4 data-i="sk3"></h4><div class="tags"><span>PostgreSQL</span><span>Google Sheets</span><span>Apps Script</span></div></div>
+    <div class="sk"><h4>BI</h4><div class="tags"><span>Microsoft Power BI</span><span data-i="sk_dash"></span></div></div>
+    <div class="sk"><h4 data-i="sk5"></h4><div class="tags"><span>Git</span><span>GitHub</span></div></div>
+  </div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+  <div class="sh"><i>05.</i><h2 data-i="certh"></h2></div>
+  <div class="certs">
+    <div class="cert"><b>CPA-20</b><span data-i="cert1"></span></div>
+    <div class="cert"><b data-i="langt"></b><span>Português · English · Español · Français</span></div>
+  </div>
+</div></section>
+
+<section id="contato" class="contact"><div class="wrap">
+  <div class="sh" style="justify-content:center"><i>06.</i><h2 data-i="ch"></h2></div>
+  <p data-i="cp"></p>
+  <a class="btn p" href="https://www.linkedin.com/in/jorge-david-bolognesi-43529b298/" target="_blank" rel="noopener" data-i="cbtn"></a>
+  <div class="links">
+    <a href="https://www.linkedin.com/in/jorge-david-bolognesi-43529b298/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/jordavid04" target="_blank" rel="noopener">GitHub</a>
+    <!-- <a href="mailto:SEU_EMAIL">E-mail</a> -->
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Jorge David Bolognesi</div></footer>
+
+<script>
+const T={
+pt:{
+ nav_about:"Sobre",nav_exp:"Experiência",nav_proj:"Projetos",
+ badge:"Engenharia de Dados · Automação · BI",
+ hi:"Olá, eu sou",
+ tagline:"Transformo dados brutos em pipelines confiáveis e decisões de negócio.",
+ cta1:"Fale comigo →",cta2:"Ver projetos",
+ about1:"Sou Analista de Dados com foco em Engenharia de Dados, nuvem e modelagem quantitativa. Construo rotinas de ingestão e transformação (ETL/ELT) com Python e SQL no Azure e Databricks, e entrego soluções analíticas em Power BI.",
+ about2:"Tenho certificação financeira (CPA-20) e fluência em quatro idiomas (português, inglês, espanhol e francês). Gosto de conectar o rigor técnico da infraestrutura de dados às decisões de negócio e de risco.",
+ about3:"Estou aprofundando minha base em engenharia de dados (bancos de dados, clusters e PySpark) e publicando projetos práticos no GitHub.",
+ st1:"idiomas fluentes",st2:"certificação financeira",st3:"pipelines em nuvem",
+ j1t:"Analista de Dados",j1m:"jun. 2026 — atual · Itajaí, SC · Híbrido",
+ j1a:"Pipelines de ingestão, transformação e carga (ETL/ELT) em Azure/Databricks com Python e SQL, integrando grandes volumes de dados de preços, custos e margens.",
+ j1b:"Consolidação, conciliação e garantia de integridade das bases (Data Quality) para relatórios e análises estratégicas.",
+ j1c:"Modelagem analítica para simulação de cenários de preço, cálculo de margens e acompanhamento de win-rate em propostas e concorrências públicas.",
+ j1d:"Dashboards executivos em Power BI (DAX avançado), automações de controle de contratos com alertas de vigência e consultas em PostgreSQL, com versionamento em Git/GitHub.",
+ j2t:"Assessor de Investimentos",j2m:"mar. 2026 — mai. 2026 · Freelance · Remoto",
+ j2a:"Gestão quantitativa de portfólios e mitigação de risco para investidores estrangeiros do segmento Affluent.",
+ j2b:"Uso de SQL, Python e Power BI para embasar decisões de alocação e produzir relatórios de desempenho em múltiplos idiomas.",
+ j3t:"Estagiário de BI",j3m:"jan. 2025 — dez. 2025 · Camboriú, SC",
+ j3a:"Dashboards no Power BI com estatística (desvio padrão, análise percentual) para estudos socioeconômicos e planejamento da assistência estudantil.",
+ j3b:"Consultas em PostgreSQL, Google Sheets e Apps Script, com gestão de dados sensíveis e foco em confidencialidade.",
+ wip:"em construção",
+ p1t:"Simulador Monte Carlo para ações da B3",p1d:"Simulação de risco e preço (Movimento Browniano Geométrico) para PETR4, VALE3 e GOLD11: 40 trajetórias por ativo em 90 dias, com Python dentro do Power BI e dados via yfinance.",
+ p2t:"Portal de monitoramento de licitações",p2d:"Protótipo que substitui planilhas por um sistema central de licitações, atas e contratos, com regras no banco, exportação XLSX/CSV e 51 testes.",
+ p3t:"Plataforma de suitability de investidores",p3d:"Projeto de extensão universitária em dupla: questionário de suitability ANBIMA (18 questões) com sugestão de alocação via Gemini, em Next.js, PostgreSQL e Docker.",
+ p4t:"Pipeline de ingestão de dados",p4d:"Ingestão em Python para PostgreSQL com validações automáticas de Data Quality, versionado e documentado.",
+ pnote:"Todos os projetos e código no GitHub:",
+ sk1:"Linguagens",sk2:"Dados & Cloud",sk3:"Bancos de dados",sk4:"Conceitos",sk5:"Ferramentas",
+ pyspark:"PySpark (básico)",sk_dash:"Dashboards executivos",sk_stat:"Estatística",sk_price:"Otimização de preços",
+ certh:"Certificações & Idiomas",cert1:"Certificação financeira (ANBIMA)",langt:"Idiomas",
+ ch:"Vamos conversar",cp:"Aberto a oportunidades em Análise e Engenharia de Dados. Me mande uma mensagem.",cbtn:"Falar no LinkedIn"
+},
+en:{
+ nav_about:"About",nav_exp:"Experience",nav_proj:"Projects",
+ badge:"Data Engineering · Automation · BI",
+ hi:"Hi, I'm",
+ tagline:"I turn raw data into reliable pipelines and business decisions.",
+ cta1:"Get in touch →",cta2:"View projects",
+ about1:"I'm a Data Analyst focused on Data Engineering, cloud and quantitative modeling. I build ingestion and transformation routines (ETL/ELT) with Python and SQL on Azure and Databricks, and deliver analytics in Power BI.",
+ about2:"I hold a financial certification (CPA-20) and speak four languages (Portuguese, English, Spanish and French). I like linking the technical rigor of data infrastructure to business and risk decisions.",
+ about3:"I'm deepening my data engineering foundation (databases, clusters and PySpark) and publishing hands-on projects on GitHub.",
+ st1:"fluent languages",st2:"financial certification",st3:"cloud pipelines",
+ j1t:"Data Analyst",j1m:"Jun 2026 — present · Itajaí, SC · Hybrid",
+ j1a:"Ingestion, transformation and load (ETL/ELT) pipelines on Azure/Databricks with Python and SQL, integrating large volumes of pricing, cost and margin data.",
+ j1b:"Consolidation, reconciliation and integrity checks on datasets (Data Quality) for reports and strategic analysis.",
+ j1c:"Analytical modeling for price scenario simulation, margin calculation and win-rate tracking on proposals and public tenders.",
+ j1d:"Executive Power BI dashboards (advanced DAX), contract-control automations with expiry alerts, and PostgreSQL queries, versioned with Git/GitHub.",
+ j2t:"Investment Advisor",j2m:"Mar 2026 — May 2026 · Freelance · Remote",
+ j2a:"Quantitative portfolio management and risk mitigation for foreign Affluent-segment investors.",
+ j2b:"Used SQL, Python and Power BI to support allocation decisions and produce performance reports in multiple languages.",
+ j3t:"BI Intern",j3m:"Jan 2025 — Dec 2025 · Camboriú, SC",
+ j3a:"Power BI dashboards with statistics (standard deviation, percentage analysis) for socioeconomic studies and student-aid planning.",
+ j3b:"Queries in PostgreSQL, Google Sheets and Apps Script, handling sensitive data with a focus on confidentiality.",
+ wip:"in progress",
+ p1t:"Monte Carlo Simulator for B3 Stocks",p1d:"Risk and price simulation (Geometric Brownian Motion) for PETR4, VALE3 and GOLD11: 40 paths per asset over 90 days, with Python inside Power BI and data from yfinance.",
+ p2t:"Tender Monitoring Portal",p2d:"Prototype that replaces spreadsheets with one central system for tenders, price agreements and contracts, with database-enforced rules, XLSX/CSV export and 51 tests.",
+ p3t:"Investor Suitability Platform",p3d:"University extension project built as a pair: ANBIMA suitability questionnaire (18 questions) with Gemini-based allocation suggestions, using Next.js, PostgreSQL and Docker.",
+ p4t:"Data Ingestion Pipeline",p4d:"Python ingestion into PostgreSQL with automated Data Quality checks, versioned and documented.",
+ pnote:"All projects and code on GitHub:",
+ sk1:"Languages",sk2:"Data & Cloud",sk3:"Databases",sk4:"Concepts",sk5:"Tools",
+ pyspark:"PySpark (basic)",sk_dash:"Executive dashboards",sk_stat:"Statistics",sk_price:"Price optimization",
+ certh:"Certifications & Languages",cert1:"Financial certification (ANBIMA)",langt:"Languages",
+ ch:"Let's talk",cp:"Open to Data Analysis and Data Engineering opportunities. Send me a message.",cbtn:"Message me on LinkedIn"
+}};
+let lang='en';
+try{const s=localStorage.getItem('lang');if(s)lang=s}catch(e){}
+function apply(){
+  document.documentElement.lang=lang==='pt'?'pt-BR':'en';
+  document.querySelectorAll('[data-i]').forEach(el=>{const v=T[lang][el.dataset.i];if(v!==undefined)el.textContent=v});
+  document.getElementById('lang').textContent=lang==='pt'?'EN':'PT';
+}
+document.getElementById('lang').onclick=()=>{lang=lang==='pt'?'en':'pt';try{localStorage.setItem('lang',lang)}catch(e){};apply()};
+apply();
+</script>
+</body>
+</html>
