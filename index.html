@@ -32,10 +32,10 @@ header{position:sticky;top:0;z-index:10;background:rgba(6,9,15,.85);backdrop-fil
 @media(max-width:640px){.nav-r a.hide{display:none}}
 
 .hero{text-align:center;padding:90px 0 70px}
-.avatar{width:132px;height:132px;border-radius:50%;margin:0 auto 22px;display:grid;place-items:center;
+.avatar{width:132px;height:132px;flex:none;overflow:hidden;border-radius:50%;margin:0 auto 22px;display:grid;place-items:center;
   background:linear-gradient(135deg,var(--accent),var(--accent2));padding:3px}
-.avatar span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--bg2);font-family:var(--mono);font-size:38px;color:var(--accent)}
-.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.avatar span{display:grid;place-items:center;width:126px;height:126px;border-radius:50%;background:var(--bg2);font-family:var(--mono);font-size:38px;color:var(--accent)}
+.avatar img{width:126px;height:126px;border-radius:50%;object-fit:cover;object-position:center 25%;display:block}
 .badge{display:inline-flex;gap:8px;align-items:center;font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:6px 14px;background:var(--bg2)}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
 .hi{font-family:var(--mono);color:var(--muted);margin-top:26px;font-size:14px}
@@ -115,7 +115,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:v
 <main id="top">
 <div class="wrap">
   <div class="hero">
-   <div class="avatar"><img src="icon.jpeg" alt="Jorge David Bolognesi" style="display:none" onload="this.style.display='block';this.nextElementSibling.style.display='none'" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='foto.jpg'}"><span>JB</span></div>
+    <div class="avatar"><img src="icon.jpeg" alt="Jorge David Bolognesi" style="display:none" onload="this.style.display='block';this.nextElementSibling.style.display='none'" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='foto.jpg'}"><span>JB</span></div>
     <div class="badge"><i class="dot"></i><span data-i="badge"></span></div>
     <p class="hi" data-i="hi"></p>
     <h1>Jorge David Bolognesi</h1>
