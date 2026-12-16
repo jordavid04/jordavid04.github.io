@@ -3,7 +3,7 @@
 **Data Analyst · Data Engineering · Automation · BI**
 Itajaí, Santa Catarina, Brazil · PT / EN / ES / FR
 
-I turn raw data into reliable pipelines and business decisions. I work with Python, SQL, Power BI and Azure Databricks, and I'm growing into Data Engineering (pipelines, databases, clusters and PySpark).
+I turn raw data into reliable pipelines and business decisions. I work with Python, SQL, Power BI and Databricks, and I'm growing into Data Engineering (pipelines, databases, clusters and PySpark) and Data Science.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jordavid04.github.io-38bdf8)](https://jordavid04.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jorge%20David%20Bolognesi-0a66c2?logo=linkedin)](https://www.linkedin.com/in/jorge-david-bolognesi-43529b298/)
@@ -18,10 +18,13 @@ I turn raw data into reliable pipelines and business decisions. I work with Pyth
 
 ## Tech
 
-- **Data engineering:** Python, SQL, PostgreSQL, Azure Databricks, ETL/ELT, Data Quality, PySpark (basic)
+- **Data engineering:** Python, SQL, PostgreSQL, Databricks (SQL), ETL/ELT, Data Quality, PySpark (basic)
 - **BI & analytics:** Power BI (DAX), statistics, quantitative modeling
 - **Tools:** Git, GitHub, Docker
 
 ## Experience
 
-- **Data Analyst @ Cantu Inc** (2026 – present): ETL/ELT pipelines on Azure/Databricks, process automation and executive dashboards.
+- **Data Analyst @ Cantu Inc** (Jun 2026 – present): Python data extraction and standardization, Data Quality, workflow automation and executive Power BI dashboards.
+- **Data Scientist (Jr), Freelance** (Jan 2026 – May 2026): historical portfolio data with Python and SQL, stochastic simulations (Brownian motion) and Power BI reports.
+- **BI Intern @ Instituto Federal Catarinense** (Oct 2024 – Oct 2025): Power BI dashboards and PostgreSQL queries for institutional studies.
+
