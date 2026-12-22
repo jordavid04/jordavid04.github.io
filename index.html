@@ -136,8 +136,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:v
   <p data-i="about3"></p>
   <div class="stats">
     <div class="stat"><b>4</b><span data-i="st1"></span></div>
-    <div class="stat"><b>CPA-20</b><span data-i="st2"></span></div>
     <div class="stat"><b>ETL/ELT</b><span data-i="st3"></span></div>
+    <div class="stat"><b data-i="st4n"></b><span data-i="st4"></span></div>
   </div>
 </div></section>
 
@@ -195,6 +195,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:v
 <section id="certs"><div class="wrap">
   <div class="sh"><i>05.</i><h2 data-i="certh"></h2></div>
   <div class="certs">
+    <div class="cert"><b>Databricks Fundamentals</b><span data-i="cert2"></span></div>
     <div class="cert"><b>CPA-20</b><span data-i="cert1"></span></div>
     <div class="cert"><b data-i="langt"></b><span>Português · English · Español · Français</span></div>
   </div>
@@ -226,7 +227,7 @@ pt:{
  about1:"Sou Analista de Dados com foco em Engenharia de Dados e BI. Construo pipelines ETL/ELT com Python e SQL, com atenção à qualidade e à confiabilidade dos dados, e já automatizei processos que consumiam horas de trabalho manual por dia. Entrego análises em Power BI e atualmente aprofundo meus estudos em Databricks e Spark.",
  about2:"Tenho certificação financeira (CPA-20) e fluência em quatro idiomas (português, inglês, espanhol e francês). Gosto de conectar o rigor técnico da infraestrutura de dados às decisões de negócio e de risco.",
  about3:"Tenho interesse crescente em Ciência de Dados (estatística e modelagem) e gosto de aprender novas tecnologias, inclusive IA, para transformá-las em valor de negócio.",
- st1:"idiomas fluentes",st2:"certificação financeira",st3:"com Python e SQL",
+ st1:"idiomas fluentes",st3:"com Python e SQL",st4n:"Databricks",st4:"Fundamentals · curso concluído",
  j1t:"Analista de Dados",j1m:"jun. 2026 — atual · Itajaí, SC · Híbrido",
  j1a:"Extração de dados de preços com Python, padronização e integração com as bases de custos e margens operacionais; consulta e exploração de dados de vendas e cotações no Databricks (SQL).",
  j1b:"Data Quality: cruzamento, conciliação e integridade das bases, garantindo a confiabilidade de relatórios e análises estratégicas.",
@@ -243,11 +244,11 @@ pt:{
  p1t:"Simulador Monte Carlo para ações da B3",p1d:"Simulação de risco e preço (Movimento Browniano Geométrico) para PETR4, VALE3 e GOLD11: 40 trajetórias por ativo em 90 dias, com Python dentro do Power BI e dados via yfinance.",
  p2t:"Portal de monitoramento de licitações",p2d:"Protótipo que substitui planilhas por um sistema central de licitações, atas e contratos, com regras no banco, exportação XLSX/CSV e 51 testes.",
  p3t:"Plataforma de suitability de investidores",p3d:"Projeto de extensão universitária em dupla: questionário de suitability ANBIMA (18 questões) com sugestão de alocação via Gemini, em Next.js, PostgreSQL e Docker.",
- p4t:"Pipeline de preços de combustível",p4d:"Ingestão de dados públicos de preços de combustível em Python, com PostgreSQL, PySpark, validações de Data Quality, modelo preditivo com scikit-learn e visualização em HTML.",
+ p4t:"Pipeline de preços de combustível",p4d:"Pipeline bronze/silver/gold com 2,3 milhões de linhas de preços da ANP: Python, PostgreSQL, validações de Data Quality com quarentena e dashboard interativo (PT/EN). Em andamento: PySpark e previsão com scikit-learn.",
  pnote:"Todos os projetos e código no GitHub:",
  sk1:"Linguagens",sk2:"Dados & Cloud",sk3:"Bancos de dados",sk4:"Conceitos",sk5:"Ferramentas",
  pyspark:"PySpark (básico)",sk_dash:"Dashboards executivos",sk_stat:"Estatística",sk_price:"Otimização de preços",
- certh:"Certificações & Idiomas",cert1:"Certificação financeira (ANBIMA)",langt:"Idiomas",
+ certh:"Certificações & Idiomas",cert1:"Certificação financeira (ANBIMA)",cert2:"Databricks Academy · curso concluído (dez. 2026)",langt:"Idiomas",
  ch:"Vamos conversar",cp:"Aberto a oportunidades em Análise e Engenharia de Dados. Me mande uma mensagem.",cbtn:"Falar no LinkedIn"
 },
 en:{
@@ -260,7 +261,7 @@ en:{
  about1:"I'm a Data Analyst focused on Data Engineering and BI. I build ETL/ELT pipelines with Python and SQL, with attention to data quality and reliability, and I have automated processes that used to take hours of manual work every day. I deliver analytics in Power BI and I am currently deepening my studies in Databricks and Spark.",
  about2:"I hold a financial certification (CPA-20) and speak four languages (Portuguese, English, Spanish and French). I like linking the technical rigor of data infrastructure to business and risk decisions.",
  about3:"I have a growing interest in Data Science (statistics and modeling) and enjoy learning new technologies, including AI, to turn them into business value.",
- st1:"fluent languages",st2:"financial certification",st3:"with Python and SQL",
+ st1:"fluent languages",st3:"with Python and SQL",st4n:"Databricks",st4:"Fundamentals · course completed",
  j1t:"Data Analyst",j1m:"Jun 2026 — present · Itajaí, SC · Hybrid",
  j1a:"Python extraction of pricing data, standardization and integration with operational cost and margin datasets; querying and exploring sales and quotation data in Databricks (SQL).",
  j1b:"Data Quality: cross-referencing, reconciliation and integrity checks to keep reports and strategic analyses reliable.",
@@ -277,11 +278,11 @@ en:{
  p1t:"Monte Carlo Simulator for B3 Stocks",p1d:"Risk and price simulation (Geometric Brownian Motion) for PETR4, VALE3 and GOLD11: 40 paths per asset over 90 days, with Python inside Power BI and data from yfinance.",
  p2t:"Tender Monitoring Portal",p2d:"Prototype that replaces spreadsheets with one central system for tenders, price agreements and contracts, with database-enforced rules, XLSX/CSV export and 51 tests.",
  p3t:"Investor Suitability Platform",p3d:"University extension project built as a pair: ANBIMA suitability questionnaire (18 questions) with Gemini-based allocation suggestions, using Next.js, PostgreSQL and Docker.",
- p4t:"Fuel Price Pipeline",p4d:"Python ingestion of public fuel price data, with PostgreSQL, PySpark, Data Quality checks, a predictive model with scikit-learn and an HTML visualization.",
+ p4t:"Fuel Price Pipeline",p4d:"Bronze/silver/gold pipeline with 2.3 million rows of ANP fuel prices: Python, PostgreSQL, Data Quality checks with a quarantine table and an interactive dashboard (EN/PT). In progress: PySpark and forecasting with scikit-learn.",
  pnote:"All projects and code on GitHub:",
  sk1:"Languages",sk2:"Data & Cloud",sk3:"Databases",sk4:"Concepts",sk5:"Tools",
  pyspark:"PySpark (basic)",sk_dash:"Executive dashboards",sk_stat:"Statistics",sk_price:"Price optimization",
- certh:"Certifications & Languages",cert1:"Financial certification (ANBIMA)",langt:"Languages",
+ certh:"Certifications & Languages",cert1:"Financial certification (ANBIMA)",cert2:"Databricks Academy · course completed (Dec 2026)",langt:"Languages",
  ch:"Let's talk",cp:"Open to Data Analysis and Data Engineering opportunities. Send me a message.",cbtn:"Message me on LinkedIn"
 }};
 let lang='en';
@@ -296,4 +297,3 @@ apply();
 </script>
 </body>
 </html>
-
